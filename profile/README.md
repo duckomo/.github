@@ -6,6 +6,7 @@ Duckomo is a Hiwonder WonderDuck turned into an open source, real time data engi
 
 * 🌐 Website: [duckomo.com](https://duckomo.com)
 * 💻 Code: [SykamVenkata/wonderduck-realtime-lakehouse](https://github.com/SykamVenkata/wonderduck-realtime-lakehouse)
+* 📬 Newsletter: [Duckumentation](https://www.linkedin.com/newsletters/7536956762021703681/), weekly build notes on LinkedIn
 * 🎬 Follow Duckomo: [YouTube](https://www.youtube.com/@theduckomo) · [X](https://x.com/theduckomo) · [Instagram](https://www.instagram.com/theduckomo/) · [TikTok](https://www.tiktok.com/@duckomo)
 * 👤 Created by **Narendra Sykam**: [LinkedIn](https://www.linkedin.com/in/vnarendrasykam/) · [Portfolio](https://sykamsolutions.com/portfolio/) · [GitHub](https://github.com/SykamVenkata)
 
