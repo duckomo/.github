@@ -7,7 +7,7 @@ Duckomo™ is a Hiwonder WonderDuck turned into an open source, real time data e
 * Website: [https://duckomo.com](https://duckomo.com)
 * Code: [SykamVenkata/wonderduck-realtime-lakehouse](https://github.com/SykamVenkata/wonderduck-realtime-lakehouse)
 * Newsletter: [Duckumentation](https://www.linkedin.com/newsletters/7536956762021703681/), weekly build notes on LinkedIn
-* Follow Duckomo™: [YouTube](https://www.youtube.com/@theduckomo) · [X](https://x.com/theduckomo) · [Instagram](https://www.instagram.com/theduckomo/) · [TikTok](https://www.tiktok.com/@duckomo)
+* Follow Duckomo™: [YouTube](https://www.youtube.com/@theduckomo) · [X](https://x.com/theduckomo) · [Instagram](https://www.instagram.com/theduckomo/) · [TikTok](https://www.tiktok.com/@duckomo) · [Facebook](https://www.facebook.com/theduckomo)
 * Created by **Narendra Sykam**: [LinkedIn](https://www.linkedin.com/in/vnarendrasykam/) · [Portfolio](https://sykamsolutions.com/portfolio/) · [GitHub](https://github.com/SykamVenkata)
 
 <sub>Duckomo™ is built on a [Hiwonder](https://www.hiwonder.com) WonderDuck. WonderDuck model © Hiwonder, CC BY-NC-SA 4.0. Unofficial community project, not affiliated with or endorsed by Hiwonder. WonderDuck is a trademark of Hiwonder.</sub>
