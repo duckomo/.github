@@ -1,4 +1,4 @@
-# Duckomo™ 🎧🦆
+# Duckomo™
 
 **The robot duck that streams its data into the Lakehouse.**
 
